@@ -15,15 +15,15 @@ drwxr-xr-x  3 tca  tca   512 Dec 25 22:46 ..
 -rw-r--r--  1 tca  tca    35 Dec 26 15:36 config
 
 #### - setting permissions - ####
-mkdir ~/.ssh
-cd ~/.ssh
-ssh-keygen -t rsa -b 4096 -N '' -C "example@mail.com" -f ~/.ssh/id_rsa
-chmod 700 ~/.ssh
-chmod 644 ~/.ssh/authorized_keys
-chmod 644 ~/.ssh/known_hosts
-chmod 644 ~/.ssh/config
-chmod 600 ~/.ssh/id_rsa
-chmod 644 ~/.ssh/id_rsa.pub
+* mkdir ~/.ssh
+* cd ~/.ssh
+* ssh-keygen -t rsa -b 4096 -N '' -C "example@mail.com" -f ~/.ssh/id_rsa
+* chmod 700 ~/.ssh
+* chmod 644 ~/.ssh/authorized_keys
+* chmod 644 ~/.ssh/known_hosts
+* chmod 644 ~/.ssh/config
+* chmod 600 ~/.ssh/id_rsa
+* chmod 644 ~/.ssh/id_rsa.pub
 
 #### --------- end --------- ####
 BSD restart sshd daemon: rcctl restart sshd
