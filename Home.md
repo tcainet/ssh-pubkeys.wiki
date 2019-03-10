@@ -5,6 +5,7 @@ Summary of steps to enable ‘passwordless logins’ using SSH private/public RS
 drwx------  2 tca   tca     512 Dec 26 16:07 .ssh
 
 tca@thegate:/home/tca>ls -lf ~/.ssh
+
 total 32
 * drwx------  2 tca  tca   512 Dec 26 16:07 .
 * drwxr-xr-x  3 tca  tca   512 Dec 25 22:46 ..
